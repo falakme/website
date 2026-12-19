@@ -1,0 +1,59 @@
+.stack-stage { --stage-delay: 80ms; }
+.stack-stage--approval { --stage-delay: 1340ms; }
+.stack-stage--data { --stage-delay: 2600ms; }
+.stack-frame { opacity: .72; }
+.stack-detail { opacity: .23; }
+.stack-stage[data-selected] .stack-detail { opacity: 1; }
+.stack-signal-ring { opacity: 0; }
+.stack-stage[data-selected] .stack-switch { translate: 8px 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .stack-detail { transition: opacity 480ms var(--motion-ease); }
+  .stack-switch { transition: translate 420ms var(--motion-ease); }
+
+  [data-animation-ready]:not([data-animation-started]) :is(.stack-frame, .stack-stage) { opacity: 0; }
+  [data-animation-started] .stack-frame { animation: stack-frame-in 720ms ease-out both; }
+  [data-animation-started] .stack-frame-line { animation: stack-outline 850ms var(--motion-ease) both; }
+  [data-animation-started] .stack-stage {
+    animation: stack-assemble 1100ms cubic-bezier(.28, .68, .32, 1) var(--stage-delay) both;
+  }
+  [data-animation-started] .stack-stage--data[data-selected][data-stack-settled] .stack-pixel--signal {
+    animation: stack-pixel-in 875ms var(--motion-ease) var(--pixel-delay) backwards;
+  }
+  [data-animation-started] .stack-stage--data[data-selected][data-stack-settled] .stack-signal-ring {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: stack-signal 1020ms var(--motion-ease) both;
+  }
+  [data-animation-started] .stack-stage--approval[data-selected][data-stack-settled] .stack-message {
+    animation: stack-message 2.9s ease-in-out var(--message-delay) infinite both;
+  }
+  [data-animation-started] .stack-stage--logs[data-selected][data-stack-settled] .stack-log {
+    animation: stack-entry 460ms var(--motion-ease) var(--log-delay) both;
+  }
+  [data-animation-ready]:not([data-animation-running]) :is(.stack-stage, .stack-frame, .stack-frame-line, .stack-message, .stack-pixel, .stack-signal-ring, .stack-log) {
+    animation-play-state: paused;
+  }
+
+  @keyframes stack-frame-in { from { opacity: 0; } }
+  @keyframes stack-outline {
+    from { stroke-dasharray: 0 1; } to { stroke-dasharray: 1 0; }
+  }
+  @keyframes stack-assemble {
+    from { opacity: 0; translate: 0 23px; } to { opacity: 1; translate: 0; }
+  }
+  @keyframes stack-signal {
+    from { opacity: .85; scale: .14; } to { opacity: 0; scale: 1.18; }
+  }
+  @keyframes stack-pixel-in {
+    from { opacity: 0; }
+  }
+  @keyframes stack-message {
+    0%, 100% { opacity: .42; scale: .94; }
+    33%, 52% { opacity: 1; scale: 1; }
+  }
+  @keyframes stack-entry {
+    from { opacity: 0; translate: -4px 0; } to { opacity: 1; translate: 0; }
+  }
+  .stack-message { transform-box: fill-box; transform-origin: center; }
+}
