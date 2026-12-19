@@ -1,5 +1,6 @@
 import { socialImage } from '../../../components/social-image';
 import { caseStudies } from '../../../content/cases';
+export const dynamic = 'force-static';
 export const alt = 'Falak — Case study';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
