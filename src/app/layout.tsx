@@ -11,6 +11,9 @@ import './process-motion.css';
 import './security-motion.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://falak.me'),
+  openGraph: { siteName, type: 'website' },
+  twitter: { card: 'summary_large_image' },
   title: {
     default: `${siteName} – AI Agency & Automation`,
     template: `%s – ${siteName} AI Agency`,
