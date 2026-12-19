@@ -1,6 +1,6 @@
 import { PixelVisual } from '../components/pixel-visuals';
 import { Action } from '../components/ui';
-import { bookingUrl } from '../content/site';
+import { contactUrl } from '../content/site';
 
 export default function NotFound() {
   return (
@@ -11,7 +11,7 @@ export default function NotFound() {
         <p>This page doesn&apos;t exist.</p>
         <div className="actions">
           <Action href="/" size="large">Back home</Action>
-          <Action href={bookingUrl} variant="dark" size="large">Let us know</Action>
+          <Action href={contactUrl} variant="dark" size="large">Let us know</Action>
         </div>
       </div>
     </section>

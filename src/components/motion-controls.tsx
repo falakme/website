@@ -73,8 +73,14 @@ export function SlidingPanels({ active, children, className, loop = false }: {
   );
 }
 
-export function RollingPrice({ currency, monthly, annual, yearly, unit, yearlyUnit }: {
+export function CurrencyMark({ mark }: { mark: string }) {
+  const spaced = /^[A-Za-z\u0600-\u06ff]/.test(mark);
+  return <><bdi>{mark}</bdi>{spaced ? '\u00a0' : ''}</>;
+}
+
+export function RollingPrice({ currency, mark, monthly, annual, yearly, unit, yearlyUnit }: {
   currency: string;
+  mark: string;
   monthly: string;
   annual: string;
   yearly: boolean;
@@ -88,9 +94,9 @@ export function RollingPrice({ currency, monthly, annual, yearly, unit, yearlyUn
   const annualDigits = annual.padStart(width);
 
   return (
-    <div className="price rolling-price" data-yearly={yearly || undefined}>
+    <div className="price rolling-price" data-yearly={yearly || undefined} data-long-price={width + mark.length > 11 || undefined}>
       <span className="price-numerals" aria-hidden="true">
-        {currency}{' '}
+        <CurrencyMark mark={mark} />
         {Array.from(monthlyDigits, (digit, index) => {
           const alternate = annualDigits[index];
           return digit === alternate ? digit : (

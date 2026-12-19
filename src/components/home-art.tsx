@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { Activity, Check, Copy, LockKeyhole, MessageCircle } from 'lucide-react';
-import { AirMark, Media } from './ui';
+import { FalakMark, Media } from './ui';
 
 export function AnnouncementPill() {
   return (
@@ -75,7 +75,7 @@ export function VoiceArt() {
           <div className="voice-wave">{[16, 21, 12, 19, 15, 21].map((height, index) => <i key={index} style={{ height, animationDelay: `-${index * .12}s` }} />)}</div>
         </div>
         <div className="voice-chat">
-          <span><AirMark className="voice-agent-mark" /> AI</span>
+          <span><FalakMark className="voice-agent-mark" /> AI</span>
           <p>"Yes, I can definitely book an appointment for you."</p>
           <div className="voice-times"><span>9 am</span><span>11 am</span><span>1 pm</span></div>
         </div>
@@ -195,7 +195,7 @@ export function OperateArt() {
 export function PlanMark() {
   return (
     <div className="plan-mark" aria-hidden="true">
-      {[0, 1, 2].map(index => <AirMark key={index} />)}
+      {[0, 1, 2].map(index => <FalakMark key={index} />)}
     </div>
   );
 }

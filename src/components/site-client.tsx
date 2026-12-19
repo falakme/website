@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { bookingUrl, navigation } from '../content/site';
-import { Action, AirMark, Brand } from './ui';
+import { contactUrl, navigation } from '../content/site';
+import { Action, FalakMark, Brand } from './ui';
 import { SelectionTrack } from './motion-controls';
 
 function BookingBar({ opening }: { opening: boolean }) {
@@ -12,7 +12,7 @@ function BookingBar({ opening }: { opening: boolean }) {
   function renderMarks(fromRight: boolean) {
     return Array.from({ length: markCount }, (_, index) => {
       const distance = fromRight ? markCount - 1 - index : index;
-      return <AirMark
+      return <FalakMark
         key={index}
         className={index % 7 === 4 || index % 11 === 8 ? 'booking-mark illuminated' : 'booking-mark'}
         style={{ '--booking-wave-delay': `${410 + distance * 13}ms` } as CSSProperties}
@@ -24,7 +24,7 @@ function BookingBar({ opening }: { opening: boolean }) {
     <div className="booking-bar" data-opening={opening || undefined}>
       <div className="booking-inner frame">
         <div className="booking-pixels" aria-hidden="true">{renderMarks(true)}</div>
-        <a href={bookingUrl}><span>Now booking</span> builds for <span className="desktop-month">january </span>2027</a>
+        <a href={contactUrl}><span>Now booking</span> builds for <span className="desktop-month">january </span>2027</a>
         <div className="booking-pixels" aria-hidden="true">{renderMarks(false)}</div>
       </div>
     </div>
@@ -109,9 +109,9 @@ export function Header() {
             <SelectionTrack selection={activeLink} />
             {renderLinks()}
           </nav>
-          <div className="desktop-contact"><Action href={bookingUrl} size="small">Get in touch</Action></div>
+          <div className="desktop-contact"><Action href={contactUrl} size="small">Get in touch</Action></div>
           <div className="mobile-contact">
-            <Action href={bookingUrl} size="small">Get started</Action>
+            <Action href={contactUrl} size="small">Get started</Action>
             <button
               ref={toggle}
               type="button"
@@ -127,7 +127,7 @@ export function Header() {
         </div>
         <nav id="mobile-navigation" className="mobile-nav" aria-label="Main navigation" aria-hidden={!open} inert={!open} data-open={open || undefined}>
           {renderLinks()}
-          <Action href={bookingUrl}>Get started</Action>
+          <Action href={contactUrl}>Get started</Action>
         </nav>
       </header>
     </>

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
-import { bookingUrl, navigation, showTestimonials } from '../content/site';
+import { contactUrl, linkedInUrl, location, navigation, showTestimonials } from '../content/site';
 import { Action, Brand, Media, SectionTitle } from './ui';
 import { PixelVisual } from './pixel-visuals';
 
@@ -37,8 +37,7 @@ export function Footer() {
           </div>
           <div className="footer-group">
             <p>Socials</p>
-            <a href="https://www.x.com" aria-label="Twitter"><span aria-hidden="true">𝕏</span>Twitter</a>
-            <a href="https://www.linkedin.com" aria-label="LinkedIn"><span className="linkedin-mark" aria-hidden="true">in</span>LinkedIn</a>
+            <a href={linkedInUrl} aria-label="LinkedIn"><span className="linkedin-mark" aria-hidden="true">in</span>LinkedIn</a>
           </div>
         </div>
       </div>
@@ -49,7 +48,7 @@ export function Footer() {
           <Link href="/privacy">Privacy</Link>
           <Link href="/404">404</Link>
         </div>
-        <a href="https://bluestar.supply/">Created by Bluestar Supply.</a>
+        <span>{location}</span>
       </div>
     </footer>
   );
@@ -61,7 +60,7 @@ export function ContactPanel({ home = false }: { home?: boolean }) {
       <div className="contact-copy grid-thirds">
         <h2 id="contact-title" className="side-title">Let's build your first agent.</h2>
         <div className="actions">
-          <Action href={bookingUrl} rollLetters>Get in touch</Action>
+          <Action href={contactUrl} rollLetters>Get in touch</Action>
           <Action href={home ? '/case-studies' : '/#process'} variant="dark" rollLetters>{home ? 'Read cases' : 'How we work'}</Action>
         </div>
       </div>

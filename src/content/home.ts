@@ -94,19 +94,19 @@ export const dataLayers = [
 export const reviews = [
   {
     company: 'Leap', logo: 'leap', image: 'priya', name: 'Priya Shah', role: 'Head of growth',
-    quote: "We were losing leads to slow response times. Air's AI SDR now qualifies everything instantly, and our team only talks to ready buyers.",
+    quote: "We were losing leads to slow response times. Falak's AI SDR now qualifies everything instantly, and our team only talks to ready buyers.",
   },
   {
     company: 'Lightbox', logo: 'lightbox', image: 'lightbox-author', name: 'Marcus Reijn', role: 'Broker',
-    quote: "In real estate, speed wins deals. Air's voice agent answers every inquiry instantly. We've booked more showings than ever.",
+    quote: "In real estate, speed wins deals. Falak's voice agent answers every inquiry instantly. We've booked more showings than ever.",
   },
   {
     company: 'Radius', logo: 'radius', image: 'elena', name: 'Elena Voss', role: 'Head of operations',
-    quote: "Air's audit found bottlenecks we didn't know existed. Their workflow now runs our entire onboarding without manual steps.",
+    quote: "Falak's audit found bottlenecks we didn't know existed. Their workflow now runs our entire onboarding without manual steps.",
   },
   {
     company: 'Rail', logo: 'rail-outline', image: 'rail-author', name: 'Daniel Cho', role: 'CX Lead',
-    quote: "Our support inbox was drowning us. Air's agent now resolves most tickets on its own. Our team finally has room to breathe.",
+    quote: "Our support inbox was drowning us. Falak's agent now resolves most tickets on its own. Our team finally has room to breathe.",
   },
 ];
 

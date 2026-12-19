@@ -249,7 +249,7 @@ export const designSections: { id: string; title: string; blocks: DesignBlock[] 
         "paragraphs": [
           "Low-emphasis links in the footer, such as credits. Not for links inside body text."
         ],
-        "sample": "©2026, Created by Bluestar Supply."
+        "sample": "United Arab Emirates"
       }
     ]
   },
@@ -1229,7 +1229,7 @@ export const designSections: { id: string; title: string; blocks: DesignBlock[] 
         "title": "Dot-grid visuals",
         "copy": [
           {
-            "text": "Three animated visuals that share one renderer. They use the same square dots, spacing, colours, accents and glow, so they look like one system. Keep their dot settings the same when you use more than one on a page. They all pause when off-screen, on hidden tabs and on the Framer canvas, and they have an FPS cap.",
+            "text": "Three animated visuals that share one renderer. They use the same square dots, spacing, colours, accents and glow, so they look like one system. Keep their dot settings the same when you use more than one on a page. They all pause when off-screen, and on hidden tabs, and they have an FPS cap.",
             "bullet": false
           }
         ]

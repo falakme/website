@@ -3,12 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": ">=20.9.0"
+    "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "next dev",
+    "dev": "FALAK_BUILD_TARGET=node next dev",
     "build": "next build",
-    "start": "next start",
+    "build:node": "FALAK_BUILD_TARGET=node next build",
+    "start": "FALAK_BUILD_TARGET=node next start",
+    "preview": "wrangler dev",
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
@@ -21,6 +23,7 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "typescript": "^5.9"
+    "typescript": "^5.9",
+    "wrangler": "4.163.0"
   }
 }

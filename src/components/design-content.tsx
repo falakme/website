@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { caseStudies } from '../content/cases';
 import type { DesignBlock } from '../content/design';
 import { reviews } from '../content/home';
+import { location } from '../content/site';
 import { AnnouncementPill } from './home-art';
 import { FaqItems, Pricing, ReviewQuote } from './home-interactive';
 import { MetricChart } from './case-interactive';
@@ -49,7 +50,7 @@ function TypeSample({ block }: { block: Extract<DesignBlock, { kind: 'type' }> }
   let sample: ReactNode = block.sample;
 
   if (block.title === 'Inline link') sample = <>Read our <Link href="/privacy">privacy policy</Link> for more details.</>;
-  if (block.title === 'Footer link') sample = <>©2026, Created by <a href="https://bluestar.supply/">Bluestar Supply</a>.</>;
+  if (block.title === 'Footer link') sample = location;
   if (className === 'side-heading') sample = <>Questions?<br />Answered.</>;
 
   return (

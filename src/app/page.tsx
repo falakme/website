@@ -4,7 +4,7 @@ import { PixelVisual } from '../components/pixel-visuals';
 import { CaseGrid, ContactPanel } from '../components/site-sections';
 import { Action, Band, SectionTitle } from '../components/ui';
 import { process, services } from '../content/home';
-import { bookingUrl, showTestimonials } from '../content/site';
+import { contactUrl, showTestimonials } from '../content/site';
 
 const serviceVisuals = [AuditArt, WorkforceArt, VoiceArt, WorkflowArt];
 const processVisuals = [RadarArt, BuildArt, OperateArt];
@@ -21,7 +21,7 @@ export default function Home() {
           <h1 id="hero-title">We build agents that<br className="hero-break" /> run your business.</h1>
           <p>We design, build, and run your agents<br className="hero-break" /> so your team doesn&apos;t have to.</p>
           <div className="actions">
-            <Action href={bookingUrl} size="large">Book a call</Action>
+            <Action href={contactUrl} size="large">Email us</Action>
             <Action href="/#process" variant="dark" size="large">How we work</Action>
           </div>
         </div>

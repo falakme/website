@@ -7,12 +7,13 @@ import {
   Search, ShieldCheck, SlidersHorizontal, Sparkles,
 } from 'lucide-react';
 import { achievements, dataLayers, plans, questions, reviews, security } from '../content/home';
-import { bookingUrl } from '../content/site';
+import { contactUrl } from '../content/site';
+import { basePricingCurrency, convertPrice, getCurrencyMark, isPricingCurrency } from '../lib/currency';
 import { PlanMark } from './home-art';
 import { SecurityLayerIcon, SecurityStackArt } from './security-stack';
 import { PixelVisual } from './pixel-visuals';
 import { Action, Media } from './ui';
-import { RollingPrice, SelectionTrack, SlidingPanels } from './motion-controls';
+import { CurrencyMark, RollingPrice, SelectionTrack, SlidingPanels } from './motion-controls';
 
 const achievementIcons = [Globe, ChartNoAxesColumnIncreasing, Map, Activity];
 
@@ -101,15 +102,40 @@ function PriceFeature({ label, explanation, Icon }: { label: string; explanation
   );
 }
 
-const formatPrice = new Intl.NumberFormat('en-AE');
-
 export function Pricing() {
   const [yearly, setYearly] = useState(false);
   const [featured, setFeatured] = useState(0);
+  const [pricing, setPricing] = useState(basePricingCurrency);
+  const { currency } = pricing;
+  const mark = getCurrencyMark(currency);
+  const formatter = new Intl.NumberFormat(currency === 'INR' ? 'en-IN' : 'en');
+  const formatPrice = (amount: number) => formatter.format(convertPrice(amount, pricing));
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    async function localizePricing() {
+      try {
+        const response = await fetch('/api/pricing-currency', { signal: controller.signal });
+        if (!response.ok) return;
+        const result: unknown = await response.json();
+        if (!controller.signal.aborted && isPricingCurrency(result)) setPricing(result);
+      } catch {
+        // The static site and network failures keep the original AED prices.
+      }
+    }
+
+    void localizePricing();
+    return () => controller.abort();
+  }, []);
+
   return (
     <div className="pricing-panel">
       <div className="pricing-title grid-thirds" data-reveal="stagger">
-        <h2>Our pricing</h2>
+        <div className="pricing-heading">
+          <h2>Our pricing</h2>
+          <p>Prices shown in {currency}{currency === 'AED' ? '.' : ', rounded up from AED.'}</p>
+        </div>
         <div className="segmented has-selection-track" role="group" aria-label="Billing period">
           <SelectionTrack selection={yearly} />
           <button type="button" onClick={() => setYearly(false)} aria-pressed={!yearly}>Monthly</button>
@@ -117,29 +143,34 @@ export function Pricing() {
         </div>
       </div>
       <div className="pricing-grid" onPointerLeave={() => setFeatured(0)}>
-        {plans.map(({ name, unit, price, annualPrice, features }, index) => (
-          <article
-            className={featured === index ? 'price-card highlighted' : 'price-card'}
-            key={name}
-            data-reveal="up"
-            data-reactive
-            onPointerEnter={(event) => { if (event.pointerType === 'mouse') setFeatured(index); }}
-            onFocus={() => setFeatured(index)}
-          >
-            <div className="price-card-title"><h3>{name}</h3><PlanMark /></div>
-            {annualPrice !== undefined
-              ? <RollingPrice currency="AED" monthly={formatPrice.format(price)} annual={formatPrice.format(annualPrice)} yearly={yearly} unit={unit} yearlyUnit="/year" />
-              : <div className="price"><span>AED {formatPrice.format(price)}</span><small>{unit}</small></div>}
-            <ul>{features.map(([label, explanation], feature) => (
-              <PriceFeature key={label} label={label} explanation={explanation} Icon={featureIcons[index][feature]} />
-            ))}</ul>
-            <Action href={bookingUrl} variant={featured === index ? 'light' : 'dark'} size="large" arrow>Get started</Action>
-          </article>
-        ))}
+        {plans.map(({ name, unit, price, annualPrice, features }, index) => {
+          const monthlyAmount = formatPrice(price);
+          return (
+            <article
+              className={featured === index ? 'price-card highlighted' : 'price-card'}
+              key={name}
+              data-reveal="up"
+              data-reactive
+              onPointerEnter={(event) => { if (event.pointerType === 'mouse') setFeatured(index); }}
+              onFocus={() => setFeatured(index)}
+            >
+              <div className="price-card-title"><h3>{name}</h3><PlanMark /></div>
+              {annualPrice !== undefined
+                ? <RollingPrice currency={currency} mark={mark} monthly={monthlyAmount} annual={formatPrice(annualPrice)} yearly={yearly} unit={unit} yearlyUnit="/year" />
+                : <div className="price" data-long-price={monthlyAmount.length + mark.length > 11 || undefined}>
+                    <span className="price-numerals"><CurrencyMark mark={mark} />{monthlyAmount}</span><small>{unit}</small>
+                  </div>}
+              <ul>{features.map(([label, explanation], feature) => (
+                <PriceFeature key={label} label={label} explanation={explanation} Icon={featureIcons[index][feature]} />
+              ))}</ul>
+              <Action href={contactUrl} variant={featured === index ? 'light' : 'dark'} size="large" arrow>Get started</Action>
+            </article>
+          );
+        })}
       </div>
       <div className="enterprise-row" data-reveal="stagger">
         <p>Looking for a custom enterprise plan?</p>
-        <Action href={bookingUrl} variant="outline" size="large">Get in touch</Action>
+        <Action href={contactUrl} variant="outline" size="large">Get in touch</Action>
       </div>
     </div>
   );

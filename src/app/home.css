@@ -145,6 +145,7 @@
 .security-stack { display: block; width: min(100%, 400px); height: auto; overflow: visible; }
 
 .pricing-title { min-height: 327px; display: flex; flex-direction: column; align-items: center; gap: 50px; padding: 100px 20px 50px; text-align: center; }
+.pricing-heading p { margin-top: 10px; color: var(--muted); font-size: 14px; }
 .pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--border); }
 .price-card { display: flex; flex-direction: column; min-height: 490px; padding: 50px var(--gutter); }
 .price-card + .price-card { border-left: 1px solid var(--border); }
@@ -157,6 +158,7 @@
 .plan-mark svg:nth-child(3) { top: -8px; color: #090909; }
 .price { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; margin-top: 40px; }
 .price > span { font-size: 34px; letter-spacing: -1.36px; font-weight: 500; line-height: 1; white-space: nowrap; }
+.price[data-long-price] > .price-numerals { font-size: 26px; letter-spacing: -.85px; }
 .price small { color: var(--dim); font-size: 14px; font-weight: 500; }
 .price-card ul { list-style: none; display: grid; gap: 10px; margin: 43px 0 40px; padding: 0; }
 .price-feature { display: flex; align-items: center; gap: 18px; font-size: 15px; line-height: 21px; letter-spacing: -.2px; color: #ededed; }

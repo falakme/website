@@ -1,6 +1,9 @@
 export const siteName = 'Falak';
 
-export const bookingUrl = 'https://cal.com/bluestarsupply/airtemplate';
+export const contactEmail = 'abdulrahman@falak.me';
+export const contactUrl = `mailto:${contactEmail}`;
+export const linkedInUrl = 'https://www.linkedin.com/company/falakme';
+export const location = 'United Arab Emirates';
 
 export const showTestimonials = false;
 
