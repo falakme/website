@@ -1,4 +1,4 @@
-import { AuditArt, AnnouncementPill, BuildArt, OperateArt, PartnerLogos, RadarArt, VoiceArt, WorkflowArt, WorkforceArt } from '../components/home-art';
+import { AuditArt, AnnouncementPill, BuildArt, OperateArt, RadarArt, VoiceArt, WorkflowArt, WorkforceArt } from '../components/home-art';
 import { Achievements, DataNetwork, FaqItems, Pricing, Reviews, Security } from '../components/home-interactive';
 import { PixelVisual } from '../components/pixel-visuals';
 import { CaseGrid, ContactPanel } from '../components/site-sections';
@@ -26,7 +26,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <PartnerLogos />
       <section id="services">
         <Band pattern="diagonal" />
         <SectionTitle>What we build</SectionTitle>
