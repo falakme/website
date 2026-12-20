@@ -26,8 +26,15 @@
 .case-card:not(:nth-child(3n + 1)), .case-grid--preview .case-card:first-child { border-left: 1px solid var(--border); }
 .case-grid--preview .case-card:last-child { border-right: 1px solid var(--border); }
 .case-card:hover, .case-card:focus-visible { color: var(--fg); background: #080808; }
-.case-card-art { width: 100%; height: 225px; object-fit: cover; transition: filter .3s; }
-.case-card:hover .case-card-art, .case-card:focus-visible .case-card-art { filter: brightness(1.3); }
+.case-card-art {
+  width: 100%;
+  height: 225px;
+  object-fit: cover;
+  /* The WebPs combine #050505 logos and #1f1f1f guide lines. Keep the guides dark. */
+  filter: brightness(7) invert(1) brightness(.9);
+  transition: filter .3s;
+}
+.case-card:hover .case-card-art, .case-card:focus-visible .case-card-art { filter: brightness(7) invert(1) brightness(1.1); }
 .case-index-links { display: flex; min-height: 96px; align-items: center; justify-content: space-between; gap: 15px; padding: 15px var(--gutter); }
 .case-index-links .action--plain { font-size: 16px; }
 
