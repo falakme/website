@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { contactUrl, navigation } from '../content/site';
+import { contactUrl, navigation, showHomeCases, showTestimonials } from '../content/site';
 import { Action, FalakMark, Brand } from './ui';
 import { SelectionTrack } from './motion-controls';
 
@@ -81,7 +81,7 @@ export function Header() {
   }, [pathname]);
 
   function renderLinks() {
-    return navigation.map(({ label, href, count }) => {
+    return navigation.filter(({ href }) => !isHome || showHomeCases || href !== '/case-studies').map(({ label, href, count }) => {
       const isCurrent = label === 'Cases'
         ? pathname.startsWith('/case-studies') || (pathname === '/' && section === 'cases')
         : pathname === '/' && href.endsWith(`#${section}`) && section !== '';
@@ -132,4 +132,21 @@ export function Header() {
       </header>
     </>
   );
+}
+
+const footerAgency = [
+  { label: 'Results', href: '/#achievements' },
+  navigation[4],
+  ...(showTestimonials ? [{ label: 'Reviews', href: '/#reviews' }] : []),
+  navigation[5],
+];
+
+export function FooterAgencyLinks() {
+  const isHome = usePathname() === '/';
+  const links = isHome && !showHomeCases
+    ? footerAgency.filter(({ href }) => href !== '/case-studies' && href !== '/#achievements')
+    : footerAgency;
+  return links.map(({ href, label }) => (
+    <Link key={href} href={href}>{label}{label === 'Cases' && <span className="nav-count">6</span>}</Link>
+  ));
 }

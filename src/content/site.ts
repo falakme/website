@@ -5,6 +5,7 @@ export const contactUrl = `mailto:${contactEmail}`;
 export const linkedInUrl = 'https://www.linkedin.com/company/falakme';
 export const location = 'United Arab Emirates';
 
+export const showHomeCases = false;
 export const showTestimonials = false;
 
 export const navigation = [

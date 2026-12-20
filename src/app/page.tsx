@@ -4,7 +4,7 @@ import { PixelVisual } from '../components/pixel-visuals';
 import { CaseGrid, ContactPanel } from '../components/site-sections';
 import { Action, Band, SectionTitle } from '../components/ui';
 import { process, services } from '../content/home';
-import { contactUrl, showTestimonials } from '../content/site';
+import { contactUrl, showHomeCases, showTestimonials } from '../content/site';
 
 const serviceVisuals = [AuditArt, WorkforceArt, VoiceArt, WorkflowArt];
 const processVisuals = [RadarArt, BuildArt, OperateArt];
@@ -17,7 +17,7 @@ export default function Home() {
           <PixelVisual mode="hero" opening />
         </div>
         <div className="hero-content">
-          <AnnouncementPill />
+          {showHomeCases && <AnnouncementPill />}
           <h1 id="hero-title">We build agents that<br className="hero-break" /> run your business.</h1>
           <p>We design, build, and run your agents<br className="hero-break" /> so your team doesn&apos;t have to.</p>
           <div className="actions">
@@ -52,12 +52,12 @@ export default function Home() {
           })}
         </div>
       </section>
-      <section id="achievements"><Band /><Achievements /></section>
+      {showHomeCases && <section id="achievements"><Band /><Achievements /></section>}
       <section id="security"><Security /></section>
       <section id="pricing"><Band /><Pricing /></section>
       <section id="data"><Band /><DataNetwork /></section>
       {showTestimonials && <section id="reviews"><Reviews /></section>}
-      <section id="cases"><Band /><CaseGrid home /></section>
+      {showHomeCases && <section id="cases"><Band /><CaseGrid home /></section>}
       <section id="faq">
         <Band />
         <div className="faq-panel grid-thirds">

@@ -1,6 +1,7 @@
+import { FooterAgencyLinks } from './site-client';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
-import { contactUrl, linkedInUrl, location, navigation, showTestimonials } from '../content/site';
+import { contactUrl, linkedInUrl, location, navigation, showHomeCases } from '../content/site';
 import { Action, Brand, Media, SectionTitle } from './ui';
 import { PixelVisual } from './pixel-visuals';
 
@@ -10,13 +11,6 @@ const footerNavigation = [
   navigation[3],
   navigation[2],
   { label: 'Data', href: '/#data' },
-];
-
-const footerAgency = [
-  { label: 'Results', href: '/#achievements' },
-  navigation[4],
-  ...(showTestimonials ? [{ label: 'Reviews', href: '/#reviews' }] : []),
-  navigation[5],
 ];
 
 export function Footer() {
@@ -31,9 +25,7 @@ export function Footer() {
           </div>
           <div className="footer-group">
             <p>Agency</p>
-            {footerAgency.map(({ href, label }) => (
-              <Link key={href} href={href}>{label}{label === 'Cases' && <span className="nav-count">6</span>}</Link>
-            ))}
+            <FooterAgencyLinks />
           </div>
           <div className="footer-group">
             <p>Socials</p>
@@ -61,7 +53,7 @@ export function ContactPanel({ home = false }: { home?: boolean }) {
         <h2 id="contact-title" className="side-title">Let's build your first agent.</h2>
         <div className="actions">
           <Action href={contactUrl} rollLetters>Get in touch</Action>
-          <Action href={home ? '/case-studies' : '/#process'} variant="dark" rollLetters>{home ? 'Read cases' : 'How we work'}</Action>
+          <Action href={home && showHomeCases ? '/case-studies' : '/#process'} variant="dark" rollLetters>{home && showHomeCases ? 'Read cases' : 'How we work'}</Action>
         </div>
       </div>
       <div className="contact-art"><PixelVisual mode="plant" /></div>
