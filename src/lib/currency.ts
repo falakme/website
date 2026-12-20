@@ -50,6 +50,7 @@ export function convertPrice(aed: number, { currency, rate }: PricingCurrency) {
 }
 
 const nativeSymbols: Record<string, string> = {
+  USD: '$', EUR: '€', GBP: '£', INR: '₹', JPY: '¥', KRW: '₩', RUB: '₽', TRY: '₺',
   AED: 'د.إ', BHD: 'د.ب.', CHF: 'CHF', CNY: '¥', CZK: 'Kč', DKK: 'kr',
   HUF: 'Ft', IDR: 'Rp', IQD: 'ع.د.', IRR: '﷼', JOD: 'د.أ.', KWD: 'د.ك.',
   LBP: 'ل.ل.', MAD: 'د.م.', MYR: 'RM', OMR: 'ر.ع.', PAB: 'B/.',

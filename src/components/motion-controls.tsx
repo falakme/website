@@ -1,5 +1,6 @@
 'use client';
 
+import { CurrencyMark } from './currency-mark';
 import { Children, useEffect, useLayoutEffect, useRef, type ReactNode } from 'react';
 
 function syncTrack(track: HTMLSpanElement) {
@@ -73,11 +74,6 @@ export function SlidingPanels({ active, children, className, loop = false }: {
   );
 }
 
-export function CurrencyMark({ mark }: { mark: string }) {
-  const spaced = /^[A-Za-z\u0600-\u06ff]/.test(mark);
-  return <><bdi>{mark}</bdi>{spaced ? '\u00a0' : ''}</>;
-}
-
 export function RollingPrice({ currency, mark, monthly, annual, yearly, unit, yearlyUnit }: {
   currency: string;
   mark: string;
@@ -96,7 +92,7 @@ export function RollingPrice({ currency, mark, monthly, annual, yearly, unit, ye
   return (
     <div className="price rolling-price" data-yearly={yearly || undefined} data-long-price={width + mark.length > 11 || undefined}>
       <span className="price-numerals" aria-hidden="true">
-        <CurrencyMark mark={mark} />
+        <CurrencyMark currency={currency} mark={mark} />
         {Array.from(monthlyDigits, (digit, index) => {
           const alternate = annualDigits[index];
           return digit === alternate ? digit : (

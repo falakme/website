@@ -13,7 +13,8 @@ import { PlanMark } from './home-art';
 import { SecurityLayerIcon, SecurityStackArt } from './security-stack';
 import { PixelVisual } from './pixel-visuals';
 import { Action, Media } from './ui';
-import { CurrencyMark, RollingPrice, SelectionTrack, SlidingPanels } from './motion-controls';
+import { CurrencyMark } from './currency-mark';
+import { RollingPrice, SelectionTrack, SlidingPanels } from './motion-controls';
 
 const achievementIcons = [Globe, ChartNoAxesColumnIncreasing, Map, Activity];
 
@@ -158,7 +159,7 @@ export function Pricing() {
               {annualPrice !== undefined
                 ? <RollingPrice currency={currency} mark={mark} monthly={monthlyAmount} annual={formatPrice(annualPrice)} yearly={yearly} unit={unit} yearlyUnit="/year" />
                 : <div className="price" data-long-price={monthlyAmount.length + mark.length > 11 || undefined}>
-                    <span className="price-numerals"><CurrencyMark mark={mark} />{monthlyAmount}</span><small>{unit}</small>
+                    <span className="price-numerals"><CurrencyMark currency={currency} mark={mark} />{monthlyAmount}</span><small>{unit}</small>
                   </div>}
               <ul>{features.map(([label, explanation], feature) => (
                 <PriceFeature key={label} label={label} explanation={explanation} Icon={featureIcons[index][feature]} />
