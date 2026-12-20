@@ -4,92 +4,101 @@ export const legalPages = {
     "sections": [
       {
         "id": "acceptance-of-terms",
-        "title": "1. Acceptance of terms",
-        "label": "Acceptance of terms",
+        "title": "1. Scope and acceptance",
+        "label": "Using Falak",
         "paragraphs": [
-          "These terms and conditions (“Terms”) apply to your use of the Falak website and to all services provided by Falak (“we”, “us” or “our”). By using our website, booking a call or accepting a proposal from us, you agree to these Terms. If you accept them on behalf of a company, you confirm that you are authorised to do so.",
-          "If you do not agree with any part of these Terms, please do not use our website or services."
+          "These terms govern your use of falak.me and the services you agree to purchase from Falak (“we”, “us”). If you accept a proposal for an organisation, you confirm that you have authority to bind it.",
+          "You may contact us without purchasing anything. Using this website does not by itself authorise a project or give us consent to use your personal data for marketing."
         ]
       },
       {
         "id": "our-services",
         "title": "2. Our services",
-        "label": "Our services",
+        "label": "Services",
         "paragraphs": [
-          "Falak designs, builds and maintains AI agents and agentic workflows for businesses. Our services can include AI audits, strategy and scoping, custom agent development, integrations with your existing tools, and ongoing support and optimisation (the “Services”).",
-          "The exact scope, deliverables and timeline of each engagement are set out in a written proposal. If a proposal conflicts with these Terms, the proposal applies to that engagement."
+          "We help businesses identify opportunities for automation, build AI agents, connect them to existing systems and support them after launch. You can commission an audit without committing to a build or an ongoing plan.",
+          "Your written proposal identifies the contracting parties, deliverables, schedule, support and fees. If it conflicts with these terms, the agreed proposal takes priority for that engagement, subject to mandatory UAE law."
         ]
       },
       {
         "id": "proposals-and-scope",
-        "title": "3. Proposals and scope",
-        "label": "Proposals and scope",
+        "title": "3. Proposals and changes",
+        "label": "Proposals",
         "paragraphs": [
-          "Every engagement starts with a proposal that describes what we will build, what we need from you and what it will cost. A proposal becomes binding once both parties have accepted it in writing, including by email or e-signature.",
-          "Requests outside the agreed scope are handled as change requests. We will tell you how a change affects the timeline and fees before we start working on it."
+          "An engagement starts when both parties accept the proposal in writing, including by email or electronic signature. Before we start extra work, we will explain any changes to cost or timing and obtain your written agreement."
         ]
       },
       {
         "id": "client-responsibilities",
-        "title": "4. Client responsibilities",
-        "label": "Client responsibilities",
+        "title": "4. Your responsibilities",
+        "label": "Responsibilities",
         "paragraphs": [
-          "Agents are only as good as the input behind them. You agree to provide the access, data, documentation and feedback we reasonably need, and to make a point of contact available throughout the engagement.",
-          "You are responsible for having the right to share any data, system access or materials you give us, and for how the delivered agents are used within your business. Delays caused by missing input may affect the timeline and fees."
+          "Please appoint a project contact and provide the information, feedback and authorised access we need. If an input is delayed, we will explain how that affects delivery.",
+          "Only share material you are entitled to provide. Limit access to what the project requires and tell us promptly if permissions change. Agree a secure channel with us before sending personal records or credentials."
         ]
       },
       {
         "id": "fees-and-payment",
-        "title": "5. Fees and payment",
-        "label": "Fees and payment",
+        "title": "5. Prices and payment",
+        "label": "Payment",
         "paragraphs": [
-          "Fees are set out in each proposal. Unless agreed otherwise, project fees are invoiced 50% upfront and 50% on delivery, and monthly retainers are invoiced in advance at the start of each month.",
-          "Invoices are payable within 14 days. Third-party costs, such as AI model usage, hosting and software licences, are passed on at cost or billed to you directly by the provider. We may pause work on overdue accounts until payment is received."
+          "We list prices in UAE dirhams (AED). Local currency estimates are converted and rounded up for display. Your proposal sets the payment currency, applicable taxes, third-party charges and final price.",
+          "Unless agreed otherwise, we invoice 50% of project fees upfront and 50% on delivery. We invoice monthly retainers at the start of each month. Annual billing follows the agreed proposal. Invoices are due within 14 days.",
+          "Hosting, software licences and model usage are charged at cost or billed directly by the provider. We may pause work on overdue accounts where UAE law permits."
         ]
       },
       {
         "id": "intellectual-property",
-        "title": "6. Intellectual property",
-        "label": "Intellectual property",
+        "title": "6. Ownership and licences",
+        "label": "Ownership",
         "paragraphs": [
-          "Once all fees for an engagement have been paid in full, you own the custom workflows, prompts, configurations and code we create specifically for you.",
-          "We keep ownership of our existing tools, frameworks, templates and know-how, including general improvements we make to them. Where these are part of your deliverables, you receive a non-exclusive, perpetual licence to use them within your business. Third-party models and software remain subject to their own licence terms."
+          "You retain your rights in the material you supply. Once you have paid the engagement fees in full, you own the custom workflows, prompts, configurations and code we create specifically for you. We document the rights transferred in the project agreement.",
+          "We retain our existing tools, templates, frameworks, know-how and general improvements. You receive a perpetual, non-exclusive licence to use any of these included in your deliverables within your business. Third-party software and models remain subject to their own licences."
         ]
       },
       {
         "id": "confidentiality-and-data",
-        "title": "7. Confidentiality and data",
-        "label": "Confidentiality and data",
+        "title": "7. Confidentiality and personal data",
+        "label": "Confidentiality",
         "paragraphs": [
-          "Everything you share with us is treated as confidential and used only to deliver the Services. We only access the systems and data the work requires, follow the security measures agreed in the proposal, and never use your data to train models that are shared with other clients.",
-          "Where we process personal data on your behalf, we do so under a data processing agreement and in line with applicable data protection law, including the GDPR. Read more in our privacy policy."
+          "We treat your project information as confidential and limit access to those who need it to provide the agreed services or comply with UAE law. We do not use your data to train models shared with other clients.",
+          "Before processing personal data on your behalf, we agree written instructions covering the purpose, data types, duration, security, providers, transfers and return or deletion of the data. Our handling of personal data is explained in our privacy policy."
         ]
       },
       {
         "id": "ai-output",
-        "title": "8. AI output",
-        "label": "AI output",
+        "title": "8. AI outputs and human review",
+        "label": "AI and oversight",
         "paragraphs": [
-          "AI agents work with probabilities, not certainties. Although we design, test and monitor every agent carefully, an agent can occasionally produce output that is incomplete or incorrect. You remain responsible for reviewing important decisions and keeping human oversight where the outcome matters.",
-          "Results described on our website, including our case studies, reflect specific engagements and are not a guarantee of similar results for your business."
+          "AI systems can produce incomplete or incorrect results. We agree with you which actions need human approval and how to escalate errors. Review important outputs before relying on them, particularly where a decision affects a person’s rights.",
+          "Case studies illustrate particular projects. Performance depends on your data, systems and use case. We do not promise the same outcome for every project."
         ]
       },
       {
         "id": "liability",
-        "title": "9. Liability",
+        "title": "9. Liability and statutory rights",
         "label": "Liability",
         "paragraphs": [
-          "We provide the Services with reasonable care and skill. To the extent permitted by law, we are not liable for indirect or consequential losses, such as lost profits, lost revenue or loss of data.",
-          "Our total liability for any claim relating to an engagement is limited to the fees you paid us for that engagement in the twelve months before the claim arose. Nothing in these Terms limits liability that cannot be limited by law."
+          "We provide our services with reasonable care and skill. To the extent UAE law permits, we exclude indirect and consequential losses and limit our total liability for an engagement to the fees you paid for it in the 12 months before the claim arose.",
+          "These limits do not apply to any liability that UAE law prohibits us from limiting. You retain all mandatory rights, including applicable consumer rights to remedies, refunds and compensation."
         ]
       },
       {
         "id": "termination-and-changes",
-        "title": "10. Termination and changes",
-        "label": "Termination",
+        "title": "10. Cancellation and termination",
+        "label": "Cancellation",
         "paragraphs": [
-          "Either party may end an engagement with 30 days’ written notice, or immediately if the other party seriously breaches these Terms and does not fix the breach within 14 days of being notified. You pay for all work completed up to the end date.",
-          "We may update these Terms from time to time. The latest version is always published on this page, and changes do not affect engagements that are already underway. These Terms are governed by Dutch law. Questions about these Terms? Get in touch with us any time."
+          "You can cancel an Operate subscription at any time by emailing us. Your agreed billing terms and mandatory UAE rights determine when service ends and whether a refund is due.",
+          "For other engagements, either party may give 30 days’ written notice. Either party may end an engagement if the other fails to remedy a serious breach within 14 days of written notice. You pay for work completed up to the end date. Confidentiality and accrued rights continue after termination."
+        ]
+      },
+      {
+        "id": "uae-law",
+        "title": "11. UAE law and disputes",
+        "label": "UAE law",
+        "paragraphs": [
+          "The laws of the United Arab Emirates govern these terms and our services, including applicable federal laws and the laws of the relevant emirate. The competent courts of the United Arab Emirates have jurisdiction over disputes, subject to mandatory UAE rules.",
+          "For questions, cancellations or complaints, email abdulrahman@falak.me. We publish revisions here. Updates do not change an existing engagement unless both parties agree in writing or UAE law requires a change."
         ]
       }
     ]
@@ -99,92 +108,96 @@ export const legalPages = {
     "sections": [
       {
         "id": "who-we-are",
-        "title": "1. Who we are",
+        "title": "1. Who handles your data",
         "label": "Who we are",
         "paragraphs": [
-          "This privacy policy explains how Falak (“we”, “us” or “our”) collects and uses personal data when you visit our website, contact us or work with us. Falak is the controller of this data and handles it in line with the General Data Protection Regulation (GDPR).",
-          "Questions about this policy or about your data? Get in touch with us via our website and we will get back to you as soon as possible."
+          "Falak operates falak.me in the United Arab Emirates (UAE). We act as the controller when we decide why and how to use personal data for this website, enquiries and our business relationships. Email abdulrahman@falak.me about your data or this policy.",
+          "This policy is governed by UAE law, including Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (UAE PDPL) where it applies. Specific UAE rules may apply to certain sectors or types of data."
         ]
       },
       {
         "id": "data-we-collect",
-        "title": "2. Data we collect",
+        "title": "2. Information we receive",
         "label": "Data we collect",
         "paragraphs": [
-          "When you contact us or book a call, we collect the details you share, such as your name, email address, company, role and the contents of your message. When we work together, we also process the contact and billing details needed to run the engagement.",
-          "When you visit our website, we collect limited technical data, such as your browser, device, the pages you view and an approximate location based on your IP address. We only use non-essential cookies with your consent."
+          "When you email us or arrange a call, we receive the details you provide, such as your name, work email, organisation, role and message. For a project, we also handle relevant correspondence, contracts, billing details and payment records.",
+          "When you visit, our hosting and security provider, Cloudflare, processes technical information such as your IP address, browser, requested page and request time. Please avoid sending sensitive data in an initial enquiry."
         ]
       },
       {
         "id": "how-we-use-your-data",
-        "title": "3. How we use your data",
-        "label": "How we use data",
+        "title": "3. Website, pricing and cookies",
+        "label": "Website and pricing",
         "paragraphs": [
-          "We use your data to respond to enquiries, prepare proposals, deliver and support our services, send invoices and keep our records up to date. Website data helps us understand how visitors use our site, so we can improve it.",
-          "We only send you updates or newsletters if you have opted in, and you can unsubscribe at any time. We never sell your personal data."
+          "We use request information to deliver pages, prevent abuse and diagnose faults. Cloudflare supplies an approximate country code so the site can choose a display currency. This does not change the underlying AED price or require access to your device’s GPS.",
+          "Our server requests exchange rates from Frankfurter using AED as the base currency. It caches rates and does not send your IP address or country code in that request.",
+          "Cloudflare may use cookies for security and site operation. We ask for consent before using optional tracking cookies. Following an external link, such as LinkedIn, takes you to a service with its own privacy practices."
         ]
       },
       {
         "id": "legal-bases",
-        "title": "4. Legal bases",
-        "label": "Legal bases",
+        "title": "4. Purposes and legal grounds",
+        "label": "Legal grounds",
         "paragraphs": [
-          "We process personal data on the basis of your consent, to prepare or perform a contract with you, to meet legal obligations such as tax and accounting rules, or for our legitimate interest in running and improving our business.",
-          "Where we rely on your consent, you can withdraw it at any time. Withdrawing consent does not affect processing that took place before."
+          "We use your details to answer enquiries, prepare quotes, provide support and manage billing. Where you are a party to a contract, we may process data needed to perform it or to take steps you request before entering into, changing or ending it.",
+          "We may also process data where necessary to meet a specific UAE legal obligation, such as keeping tax records, or to bring or defend legal claims. We obtain consent unless a permitted exception under UAE law covers the processing.",
+          "We do not sell personal data. We send marketing only if you opt in. You may withdraw consent as easily as you gave it, including by email. Withdrawal does not affect earlier lawful processing."
         ]
       },
       {
         "id": "client-data",
-        "title": "5. Client data in our projects",
-        "label": "Client data",
+        "title": "5. Client projects and AI",
+        "label": "Client projects",
         "paragraphs": [
-          "The agents we build for your business may process personal data of your customers or employees. For that data, you are the controller and we act as your processor, under a data processing agreement that sets out how the data is handled.",
-          "We only access the systems and data the work requires, and we never use client data to train AI models that are shared with other clients. Our terms and conditions explain how we handle confidentiality."
+          "If your organisation decides how customer or employee data is used and we process it on your instructions, you act as controller and we act as processor. Our written agreement defines the permitted processing and safeguards. See our terms and conditions for confidentiality provisions.",
+          "An agent may process messages, records or outputs needed for its assigned task. We do not use client data to train models shared with other clients. Where available, we use provider settings that prevent training on client data.",
+          "If a client controls your data, contact that organisation to exercise your rights. We assist it with requests relating to our work."
         ]
       },
       {
         "id": "ai-and-third-parties",
-        "title": "6. AI providers and third parties",
-        "label": "AI and third parties",
+        "title": "6. Who receives information",
+        "label": "Recipients",
         "paragraphs": [
-          "To run our business and deliver our services, we work with trusted providers for hosting, email, analytics, payments and AI models. They only receive the data they need for their task and are bound by contracts that protect it.",
-          "Where available, we use AI model settings that prevent providers from using your data to train their models."
+          "We share only the information needed for each task. Recipients may include authorised team members, Cloudflare, email and scheduling providers, payment providers and professional advisers. For client projects, they may also include agreed hosting, integration and AI model providers.",
+          "We may disclose information to competent UAE authorities or courts when legally required. You can ask us which recipients are relevant to your data."
         ]
       },
       {
         "id": "international-transfers",
-        "title": "7. International transfers",
-        "label": "International transfers",
+        "title": "7. Transfers outside the UAE",
+        "label": "Data transfers",
         "paragraphs": [
-          "We aim to store and process personal data within the European Economic Area (EEA). If data is transferred outside the EEA, for example to a provider based in the United States, we make sure appropriate safeguards are in place, such as the European Commission’s Standard Contractual Clauses.",
-          "You can ask us for more information about these safeguards at any time."
+          "Hosting, email and AI services may involve storing or processing data outside the UAE. UAE governing law does not mean that all data stays in the UAE.",
+          "Where the PDPL applies, transfers must meet Articles 22 and 23 as applicable. This may involve a recognised adequate level of protection or, where permitted, binding contractual safeguards, explicit consent or a transfer necessary to perform a qualifying contract. We explain the applicable safeguards before processing and you may request details by email."
         ]
       },
       {
         "id": "data-retention",
-        "title": "8. Data retention",
-        "label": "Data retention",
+        "title": "8. How long we keep data",
+        "label": "Retention",
         "paragraphs": [
-          "We keep personal data only for as long as we need it for the purposes in this policy. Enquiries that don’t lead to an engagement are deleted after twelve months, and client records are kept for as long as we work together.",
-          "Financial records are kept for seven years, as required by Dutch tax law. When data is no longer needed, we delete or anonymise it."
+          "We delete enquiries that do not lead to a project after 12 months unless a legal obligation or claim requires us to keep them longer. We keep project records while the engagement is active and return or delete client data under the processing agreement, subject to UAE law.",
+          "We retain tax and accounting records for the applicable UAE statutory period. We limit technical logs to what is needed for security and troubleshooting. When the purpose and any required retention period end, we delete or anonymise the data."
         ]
       },
       {
         "id": "security",
-        "title": "9. Security",
+        "title": "9. Security and data breaches",
         "label": "Security",
         "paragraphs": [
-          "We protect personal data with appropriate technical and organisational measures, including encryption, access controls, multi-factor authentication and regular reviews of who has access to what.",
-          "No system is completely secure. If a data breach puts your rights at risk, we will inform you and the relevant authorities as required by law."
+          "We protect personal data with measures appropriate to the risks, including restricted access, encryption, multi-factor authentication and access reviews. If you suspect misuse or accidental disclosure, email us promptly without including passwords or sensitive attachments.",
+          "If a breach threatens the privacy, confidentiality or security of personal data, we notify the UAE Data Office and affected people as UAE law requires. We explain the risks and protective steps. When acting as a processor, we notify the controller as soon as we become aware of a breach."
         ]
       },
       {
         "id": "your-rights",
-        "title": "10. Your rights",
-        "label": "Your rights",
+        "title": "10. Your rights and complaints",
+        "label": "Rights and complaints",
         "paragraphs": [
-          "Under the GDPR, you have the right to access, correct or delete your personal data, to restrict or object to its processing, and to receive your data in a portable format. To use any of these rights, get in touch with us and we will respond within one month.",
-          "If you are unhappy with how we handle your data, you can file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens). We may update this policy from time to time; the latest version is always published on this page."
+          "You can ask free of charge what data we process, why, who receives it, how long we keep it and how we protect it. Subject to the PDPL’s conditions and exceptions, you may request correction, erasure, restriction, a machine-readable copy or transfer to another controller.",
+          "You can object to direct marketing, including related profiling. You may also object to qualifying automated decisions that have legal or serious effects on you and request human review.",
+          "Email abdulrahman@falak.me with your request and enough information to locate your records. We may need to verify your identity. We will explain any legal limits on what we can do. You may lodge a complaint directly with the UAE Data Office if you believe your rights have been infringed. We publish any changes to this policy here."
         ]
       }
     ]
