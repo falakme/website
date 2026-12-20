@@ -1,3 +1,4 @@
+import { markPath, markViewBox } from './falak-symbol';
 import type { CSSProperties, ReactNode } from 'react';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
@@ -5,14 +6,14 @@ import { siteName } from '../content/site';
 
 export function FalakMark({ className, style }: { className?: string; style?: CSSProperties }) {
   return (
-    <svg className={className} style={style} width="17" height="16" viewBox="0 0 17 16" aria-hidden="true">
-      <path fill="currentColor" fillRule="evenodd" d="M15.228 1.465C17.071 3.224 17.278 6.009 15.714 8C17.278 9.991 17.071 12.776 15.228 14.535C13.384 16.295 10.466 16.493 8.381 15C6.296 16.493 3.377 16.295 1.534 14.535C-.309 12.776-.516 9.991 1.048 8C-.516 6.009-.309 3.224 1.534 1.465C3.377-.295 6.296-.493 8.381 1C10.466-.493 13.384-.295 15.228 1.465ZM5.32 7.999a3.009 3.009 0 1 0 6.018 0 3.009 3.009 0 0 0-6.018 0Z" />
+    <svg className={className} style={style} width="17" height="16" viewBox={markViewBox} aria-hidden="true">
+      <path fill="currentColor" d={markPath} />
     </svg>
   );
 }
 
 export function Brand() {
-  return <Link className="brand" href="/" aria-label={`${siteName} home`}><FalakMark />{siteName}</Link>;
+  return <Link className="brand" href="/" aria-label={`${siteName} home`}><FalakMark style={{ width: 23, height: 22 }} />{siteName}</Link>;
 }
 
 export function Action({

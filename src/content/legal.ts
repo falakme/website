@@ -62,7 +62,8 @@ export const legalPages = {
         "label": "Confidentiality",
         "paragraphs": [
           "We treat your project information as confidential and limit access to those who need it to provide the agreed services or comply with UAE law. We do not use your data to train models shared with other clients.",
-          "Before processing personal data on your behalf, we agree written instructions covering the purpose, data types, duration, security, providers, transfers and return or deletion of the data. Our handling of personal data is explained in our privacy policy."
+          "Before processing personal data on your behalf, we agree written instructions covering the purpose, data types, duration, security, providers, transfers and return or deletion of the data. Our handling of personal data is explained in our privacy policy.",
+          "Where the EU General Data Protection Regulation (GDPR) applies, we follow its requirements alongside applicable UAE law. When we act as a processor, our written agreement covers documented instructions, confidentiality, security, approval of subprocessors, assistance with rights requests and breaches, audits, and return or deletion of data."
         ]
       },
       {
@@ -97,7 +98,7 @@ export const legalPages = {
         "title": "11. UAE law and disputes",
         "label": "UAE law",
         "paragraphs": [
-          "The laws of the United Arab Emirates govern these terms and our services, including applicable federal laws and the laws of the relevant emirate. The competent courts of the United Arab Emirates have jurisdiction over disputes, subject to mandatory UAE rules.",
+          "The laws of the United Arab Emirates govern these terms and our services, including applicable federal laws and the laws of the relevant emirate. The competent courts of the United Arab Emirates have jurisdiction over disputes, subject to mandatory UAE rules. This choice of law and jurisdiction does not limit mandatory GDPR rights, including the right to complain to a supervisory authority or seek a judicial remedy.",
           "For questions, cancellations or complaints, email abdulrahman@falak.me. We publish revisions here. Updates do not change an existing engagement unless both parties agree in writing or UAE law requires a change."
         ]
       }
@@ -112,7 +113,8 @@ export const legalPages = {
         "label": "Who we are",
         "paragraphs": [
           "Falak operates falak.me in the United Arab Emirates (UAE). We act as the controller when we decide why and how to use personal data for this website, enquiries and our business relationships. Email abdulrahman@falak.me about your data or this policy.",
-          "This policy is governed by UAE law, including Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (UAE PDPL) where it applies. Specific UAE rules may apply to certain sectors or types of data."
+          "This policy is governed by UAE law, including Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (UAE PDPL) where it applies. Specific UAE rules may apply to certain sectors or types of data.",
+          "The EU General Data Protection Regulation (GDPR) also applies where its scope covers our processing. This can include offering services to people in the European Economic Area (EEA) or monitoring their behaviour there."
         ]
       },
       {
@@ -141,7 +143,9 @@ export const legalPages = {
         "paragraphs": [
           "We use your details to answer enquiries, prepare quotes, provide support and manage billing. Where you are a party to a contract, we may process data needed to perform it or to take steps you request before entering into, changing or ending it.",
           "We may also process data where necessary to meet a specific UAE legal obligation, such as keeping tax records, or to bring or defend legal claims. We obtain consent unless a permitted exception under UAE law covers the processing.",
-          "We do not sell personal data. We send marketing only if you opt in. You may withdraw consent as easily as you gave it, including by email. Withdrawal does not affect earlier lawful processing."
+          "We do not sell personal data. We send marketing only if you opt in. You may withdraw consent as easily as you gave it, including by email. Withdrawal does not affect earlier lawful processing.",
+          "Under the GDPR, we rely on consent for optional tracking and marketing, and on contractual necessity for services you request as a contracting party. We rely on legal obligations where applicable EU or Member State law requires processing. Our legitimate interests include securing the site, preventing abuse, managing business contacts and defending claims. We rely on these interests only when your rights and interests do not override them.",
+          "You can choose whether to provide contact and billing information. Without the details needed to respond, enter a contract or issue an invoice, we may be unable to provide the requested service."
         ]
       },
       {
@@ -169,7 +173,8 @@ export const legalPages = {
         "label": "Data transfers",
         "paragraphs": [
           "Hosting, email and AI services may involve storing or processing data outside the UAE. UAE governing law does not mean that all data stays in the UAE.",
-          "Where the PDPL applies, transfers must meet Articles 22 and 23 as applicable. This may involve a recognised adequate level of protection or, where permitted, binding contractual safeguards, explicit consent or a transfer necessary to perform a qualifying contract. We explain the applicable safeguards before processing and you may request details by email."
+          "Where the PDPL applies, transfers must meet Articles 22 and 23 as applicable. This may involve a recognised adequate level of protection or, where permitted, binding contractual safeguards, explicit consent or a transfer necessary to perform a qualifying contract. We explain the applicable safeguards before processing and you may request details by email.",
+          "For transfers subject to the GDPR from the EEA to a destination outside it, we rely on an applicable adequacy decision or appropriate safeguards, such as the European Commission’s standard contractual clauses and any necessary supplementary measures. Where neither applies, we transfer data only if a specific GDPR exception permits it. Contact us for details or a copy of the applicable safeguards."
         ]
       },
       {
@@ -187,7 +192,8 @@ export const legalPages = {
         "label": "Security",
         "paragraphs": [
           "We protect personal data with measures appropriate to the risks, including restricted access, encryption, multi-factor authentication and access reviews. If you suspect misuse or accidental disclosure, email us promptly without including passwords or sensitive attachments.",
-          "If a breach threatens the privacy, confidentiality or security of personal data, we notify the UAE Data Office and affected people as UAE law requires. We explain the risks and protective steps. When acting as a processor, we notify the controller as soon as we become aware of a breach."
+          "If a breach threatens the privacy, confidentiality or security of personal data, we notify the UAE Data Office and affected people as UAE law requires. We explain the risks and protective steps. When acting as a processor, we notify the controller as soon as we become aware of a breach.",
+          "Where the GDPR applies and we are the controller, we notify the competent supervisory authority without undue delay and, where feasible, within 72 hours of learning of a breach unless it is unlikely to pose a risk to people’s rights and freedoms. If the risk is high, we also inform affected people without undue delay unless a legal exception applies."
         ]
       },
       {
@@ -198,6 +204,18 @@ export const legalPages = {
           "You can ask free of charge what data we process, why, who receives it, how long we keep it and how we protect it. Subject to the PDPL’s conditions and exceptions, you may request correction, erasure, restriction, a machine-readable copy or transfer to another controller.",
           "You can object to direct marketing, including related profiling. You may also object to qualifying automated decisions that have legal or serious effects on you and request human review.",
           "Email abdulrahman@falak.me with your request and enough information to locate your records. We may need to verify your identity. We will explain any legal limits on what we can do. You may lodge a complaint directly with the UAE Data Office if you believe your rights have been infringed. We publish any changes to this policy here."
+        ]
+      },
+      {
+        "id": "gdpr-rights",
+        "title": "11. Your GDPR rights",
+        "label": "GDPR rights",
+        "paragraphs": [
+          "Where the GDPR applies, you may ask to access your data, correct it, have it erased, restrict its use or receive it in a portable format, subject to the conditions for each right. You can withdraw consent at any time.",
+          "You may object to processing based on legitimate interests for reasons specific to your situation. We will stop unless we can show overriding compelling grounds or need the data for legal claims. You can always object to direct marketing and related profiling, and we will stop using your data for those purposes.",
+          "We use an approximate location to display a currency. This does not decide your eligibility for services. You generally have the right not to be subject to a solely automated decision with legal or similarly significant effects. Where an exception allows such decisions, applicable safeguards may include human intervention, giving your view and challenging the decision.",
+          "Email abdulrahman@falak.me to exercise your rights. We respond without undue delay and within one month of receiving your request. If the number or complexity of requests requires up to two extra months, we will explain why within the first month.",
+          "You may complain directly to a supervisory authority, including where you usually live, work or believe the infringement occurred. You may also seek a judicial remedy."
         ]
       }
     ]

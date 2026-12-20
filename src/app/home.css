@@ -153,7 +153,7 @@
 .price-card-title { display: flex; align-items: center; justify-content: space-between; }
 .price-card-title h3 { font: 500 20px/1 Inter, sans-serif; letter-spacing: -1px; }
 .plan-mark { width: 37px; height: 31px; position: relative; color: #1e1e1e; }
-.plan-mark svg { position: absolute; inset: 0; width: 36px; height: 31px; transform: scaleY(.56); fill: #1c1c1c; stroke: #666; stroke-width: .38; }
+.plan-mark svg { position: absolute; inset: 0; width: 36px; height: 31px; transform: scaleY(.56); fill: #1c1c1c; stroke: #666; stroke-width: 9; overflow: visible; }
 .plan-mark svg:nth-child(2) { top: -4px; color: #141414; }
 .plan-mark svg:nth-child(3) { top: -8px; color: #090909; }
 .price { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; margin-top: 40px; }
